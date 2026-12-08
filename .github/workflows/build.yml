@@ -1,0 +1,34 @@
+name: Build Release APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
+      
+    - name: Generate Keystore
+      run: |
+        keytool -genkey -v -keystore my-upload-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload -storepass password123 -keypass password123 -dname "CN=Khalid Attar, OU=Dev, O=NoorApp, L=Casablanca, S=Casa, C=MA"
+        
+    - name: Build Release APK
+      run: ./gradlew assembleRelease -Pandroid.injected.signing.store.file=$PWD/my-upload-key.jks -Pandroid.injected.signing.store.password=password123 -Pandroid.injected.signing.key.alias=upload -Pandroid.injected.signing.key.password=password123
+      
+    - name: Upload Release APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: app-release
+        path: app/build/outputs/apk/release/app-release.apk
