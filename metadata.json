@@ -1,0 +1,8 @@
+{
+  "name": "نور",
+  "description": "تطبيق إسلامي متكامل يعرض أوقات الصلاة اليومية وقائمة سور القرآن الكريم وأذكار الصباح والمساء مع مسبحة رقمية واتجاه القبلة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

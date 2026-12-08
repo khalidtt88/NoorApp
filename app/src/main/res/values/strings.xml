@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">نور</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_qibla">القبلة</string>
+
+    <!-- Login Screen -->
+    <string name="login_greeting_arabic">السَّلَامُ عَلَيْكُمْ</string>
+    <string name="login_title">مرحباً بك في نور</string>
+    <string name="login_subtitle">رفيقك الهادئ لأوقات الصلاة والذكر والتدبر اليومي.</string>
+    <string name="login_email_label">البريد الإلكتروني</string>
+    <string name="login_email_placeholder">name@example.com</string>
+    <string name="login_password_label">كلمة المرور</string>
+    <string name="login_password_placeholder">أدخل كلمة المرور</string>
+    <string name="login_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="login_forgot_password_message">ستتوفر خدمة استعادة كلمة المرور عند ربط الحساب سحابياً.</string>
+    <string name="login_sign_in_button">تسجيل الدخول</string>
+    <string name="login_guest_button">المتابعة كضيف</string>
+    <string name="login_error_empty_email">يرجى إدخال البريد الإلكتروني.</string>
+    <string name="login_error_invalid_email">يرجى إدخال بريد إلكتروني صحيح.</string>
+    <string name="login_error_empty_password">يرجى إدخال كلمة المرور.</string>
+    <string name="login_show_password">إظهار كلمة المرور</string>
+    <string name="login_hide_password">إخفاء كلمة المرور</string>
+    <string name="login_ui_only_note">واجهة عرض تجريبية — لا يوجد خادم مصادقة مرتبط حالياً</string>
+
+    <!-- Home Tab -->
+    <string name="home_greeting">السلام عليكم</string>
+    <string name="home_greeting_user">السلام عليكم، %1$s</string>
+    <string name="home_sign_out_cd">العودة إلى شاشة الدخول</string>
+    <string name="home_next_prayer_label">الصلاة القادمة</string>
+    <string name="home_daily_schedule_title">مواقيت الصلاة اليوم</string>
+    <string name="home_select_city">اختر المدينة</string>
+    <string name="home_city_cd">المدينة المختارة</string>
+    <string name="home_next_badge">القادمة</string>
+    <string name="home_passed_badge">مضت</string>
+
+    <!-- Quran Tab -->
+    <string name="quran_title">القرآن الكريم</string>
+    <string name="quran_subtitle_arabic">فهرس السور المباركة</string>
+    <string name="quran_search_placeholder">ابحث عن سورة…</string>
+    <string name="quran_clear_search_cd">مسح البحث</string>
+    <string name="quran_surah_count_format">%1$d سورة</string>
+    <string name="quran_surah_prefix">سورة %1$s</string>
+    <string name="quran_surah_number_format">سورة رقم %1$d</string>
+    <string name="quran_empty_search">لا توجد سور مطابقة لـ \"%1$s\"</string>
+    <string name="quran_coming_soon_format">سورة %1$s — سيتوفر عرض المصحف الكامل قريباً.</string>
+
+    <!-- Adhkar Tab -->
+    <string name="adhkar_title">الأذكار اليومية</string>
+    <string name="adhkar_subtitle_arabic">حِصن المسلم</string>
+    <string name="adhkar_morning_tab">أذكار الصباح</string>
+    <string name="adhkar_evening_tab">أذكار المساء</string>
+    <string name="adhkar_tasbih_title">المسبحة الرقمية</string>
+    <string name="adhkar_tasbih_rounds_format">الأشواط المكتملة: %1$d</string>
+    <string name="adhkar_tasbih_tap_hint">اضغط في أي مكان داخل الحلقة للتسبيح</string>
+    <string name="adhkar_tasbih_reset">إعادة ضبط</string>
+    <string name="adhkar_tasbih_target_label">الهدف</string>
+    <string name="adhkar_tasbih_unlimited">∞</string>
+    <string name="adhkar_repeat_format">%1$d مرة</string>
+    <string name="adhkar_completed">مكتمل</string>
+
+    <!-- Qibla Tab -->
+    <string name="qibla_title">اتجاه القبلة</string>
+    <string name="qibla_subtitle_arabic">نحو المسجد الحرام</string>
+    <string name="qibla_compass_cd">بوصلة زخرفية لاتجاه القبلة</string>
+    <string name="qibla_placeholder_badge">معاينة البوصلة</string>
+    <string name="qibla_bearing_format">%1$d° %2$s من الشمال</string>
+    <string name="qibla_placeholder_title">واجهة تمهيدية لحساس البوصلة</string>
+    <string name="qibla_placeholder_body">سيتم تفعيل التوجيه المباشر عبر حساس المغناطيسية والموقع الجغرافي نحو المسجد الحرام بمكة المكرمة في التحديث القادم.</string>
+    <string name="qibla_reference_city_format">المدينة المرجعية: %1$s</string>
+
+    <!-- Settings & About Developer -->
+    <string name="settings_menu_cd">قائمة الإعدادات</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_about_developer">عن المطور</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="about_back_cd">رجوع</string>
+    <string name="about_title">عن المطور</string>
+    <string name="about_role_badge">مطور تطبيقات • المغرب</string>
+    <string name="about_developer_name">Khalid Attar</string>
+    <string name="about_bio_label">نبذة عن المطور</string>
+    <string name="about_developer_bio">Passionate Moroccan developer building useful apps</string>
+    <string name="about_social_label">تواصل مع المطور</string>
+    <string name="about_facebook">فيسبوك</string>
+    <string name="about_facebook_subtitle">الصفحة الشخصية على فيسبوك</string>
+    <string name="about_whatsapp">واتساب</string>
+    <string name="about_instagram">إنستغرام</string>
+    <string name="about_link_unavailable">تعذر فتح %1$s على هذا الجهاز.</string>
+</resources>
